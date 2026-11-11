@@ -1,9 +1,43 @@
-# Bot3
+# Bot3 / RayBOT
 
-**Advanced automation bot interface.**
+**Knowledge-trained dynamic assistant interface.**
 
-Commands, scheduling and notifications.
+A clean, browser-based bot that can be trained with custom question → answer pairs. Useful as a demo, internal tool, or starting point for a support / FAQ bot.
 
-Live: https://ram133.github.io/bot3/
+**Live:** https://ram133.github.io/bot3/
+
+---
+
+## Features
+
+- Simple admin unlock to train new responses
+- Local storage of trained knowledge pairs
+- Clean dark UI
+- Instant responses once trained
+
+## Demo credentials (public demo only)
+
+This is an open demo. Default admin access is intentionally public:
+
+- **ID:** `admin`
+- **Password:** `raybot`
+
+Do not use these credentials for any production or private deployment. Change them before using the code for real work.
+
+---
+
+## Contact & Support
+
+| Method | Details |
+|--------|---------|
+| **Phone / Signal** | +1 (671) 685-9138 · +1 (671) 456-6963 |
+| **Email** | 3659745@gmail.com · crh2123@icloud.com |
+| **Website** | [ray.services](https://ray.services) |
+| **PayPal** | crh2123@icloud.com |
+| **Custom builds** | $1/min live sessions for agents & automation |
+
+All payments go directly to Ray.
+
+---
 
 Built with Grok.
